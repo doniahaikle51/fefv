@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="yacht" />
+			<Item Name="Columns.UsrComment.Caption" Value="Comment" />
+			<Item Name="Columns.UsrManager.Caption" Value="Manager" />
+			<Item Name="Columns.UsrName.Caption" Value="Name" />
+			<Item Name="Columns.UsrPassengerCount.Caption" Value="Passenger Count" />
+			<Item Name="Columns.UsrPrice.Caption" Value="Price per day, EUR  " />
+			<Item Name="Columns.UsrStatus.Caption" Value="Status" />
+			<Item Name="Columns.UsrYachtdrive.Caption" Value="Yacht drive" />
+			<Item Name="Columns.Usrnumber.Caption" Value="number " />
+		</Items>
+	</Group>
+</Resources>

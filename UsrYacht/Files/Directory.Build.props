@@ -1,5 +1,12 @@
 <Project>
 	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrDriveType/UsrDriveType.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrDriveType/UsrDriveType.cs')" />
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrDriveTypec/UsrDriveTypec.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrDriveTypec/UsrDriveTypec.cs')" />
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrDriveTypee/UsrDriveTypee.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrDriveTypee/UsrDriveTypee.cs')" />
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrStatus/UsrStatus.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrStatus/UsrStatus.cs')" />
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/Usrstatuss/Usrstatuss.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/Usrstatuss/Usrstatuss.cs')" />
 		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrTrafficLight/UsrTrafficLight.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrTrafficLight/UsrTrafficLight.cs')" />
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrYacht/UsrYacht.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrYacht/UsrYacht.cs')" />
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrYachtdrive/UsrYachtdrive.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrYachtdrive/UsrYachtdrive.cs')" />
 	</ItemGroup>
 </Project>

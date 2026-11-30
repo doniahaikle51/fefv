@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7383ff3c-ed4c-4407-b6c0-fa45916517de",
+    "Name": "UsrYacht_MobileFormPage",
+    "ModifiedOnUtc": "\/Date(1796030616000)\/",
+    "Parent": {
+      "UId": "019c694a-1a3b-4812-b2e5-219b326061ae",
+      "Name": "MobilePageWithTabsFreedomTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "yacht mobile form page",
+    "DependsOn": []
+  }
+}
