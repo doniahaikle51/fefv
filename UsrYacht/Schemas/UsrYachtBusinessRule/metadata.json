@@ -1,0 +1,231 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "048baf8b-7541-45da-a3b7-82edaf785815",
+      "A2": "UsrYachtBusinessRule",
+      "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "b6b7d8e5-2d57-4a5f-84fe-7a4db886c90e",
+      "B8": "10.0.0.858",
+      "AD1": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+      "AD2": "EntitySchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "b94f1f5f-e73a-70d8-e529-10103adcbd61",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "293fd157-8acf-6b43-7ab7-aa13b2d7238c",
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionSetFilter",
+                    "UId": "ca460458-bf48-fc98-05ce-e6de71767d68",
+                    "BRA2": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                      "UId": "140e8f23-51b1-dbd9-69b5-7054cd387e68",
+                      "BRE2": "AttributeValue",
+                      "BRX1": "UsrManager"
+                    },
+                    "BRA3": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                      "UId": "284006dc-58d2-84d1-055a-e83e3f58dcda",
+                      "BVE1": "{\"items\":{\"f71b943d-d3ac-480a-9e60-6933df3a611e\":{\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"expressionType\":0,\"columnPath\":\"Type\"},\"isAggregative\":false,\"dataValueType\":10,\"referenceSchemaName\":\"ContactType\",\"rightExpressions\":[{\"expressionType\":2,\"parameter\":{\"dataValueType\":10,\"value\":{\"Name\":\"Employee\",\"Id\":\"60733efc-f36b-1410-a883-16d83cab0980\",\"value\":\"60733efc-f36b-1410-a883-16d83cab0980\",\"displayValue\":\"Employee\"}}}]}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"Contact\"}"
+                    }
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "b7eaaa7f-6291-6073-57e9-738bc5b5506e",
+                "BRT2": 2
+              }
+            ],
+            "BR3": "BusinessRule_5bcdb4e"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "ff85f3bb-a27b-8ef9-bdba-cf60fc61f925",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "78546bd0-b9b9-8bc4-1bf5-c45902fbd242",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "1776097b-3d52-a96f-f3f1-f261a175fb04",
+                  "BGC1": 1,
+                  "BGC2": []
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionFilterLookup",
+                    "UId": "6fb59975-26ca-9765-1b35-1a8ac1fa826b",
+                    "BSFL1": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleFilterLookupExpression",
+                      "UId": "c18cb162-a91f-acd3-c5c2-b11196d484e1",
+                      "BRE1": "Lookup",
+                      "BRE3": "City",
+                      "BVP1": "UsrCity",
+                      "BVF1": "Country"
+                    },
+                    "BSFR1": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleFilterLookupExpression",
+                      "UId": "d7b082d0-fbda-427d-fa44-438b9cd92291",
+                      "BRE1": "Lookup",
+                      "BRE3": "Country",
+                      "BVP1": "Usrcountry",
+                      "BVF1": "null"
+                    }
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "e5b39e42-fd7a-8715-983d-ca459c13ca67",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "dc84c486-ea7c-7977-4a20-6f3107543f2a",
+                "BRT1": "Usrcountry"
+              }
+            ],
+            "BR3": "BusinessRule_28f3e94"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "c2bf8fe1-bbc7-5083-5459-30646d302bf3",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "1e3cca5c-5f61-50a6-d167-f912702f302b",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                  "UId": "61593961-e4c8-3e42-3a22-ae1b8b825ba9",
+                  "BCO1": {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                    "UId": "be1b4f8e-761d-d89f-5e7f-24db046f047e",
+                    "BRE2": "AttributeValue",
+                    "BRX1": "Usrcountry"
+                  },
+                  "BCO2": {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                    "UId": "034ce56f-c047-3f9b-d23b-366a76ff18eb",
+                    "BRE2": "AttributeValue",
+                    "BRX1": "UsrCity.Country"
+                  },
+                  "BCO3": 3
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionSetValues",
+                    "UId": "28e9b4c2-15e2-1797-d3e7-7c4d5186ca38",
+                    "BSVS1": [
+                      {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleSetValueItem",
+                        "UId": "19242780-31e0-9038-ead3-f56aad843b3d",
+                        "BRA2": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                          "UId": "734c740d-3429-1836-4af6-37196c9f2fda",
+                          "BRE1": "Lookup",
+                          "BRE2": "AttributeValue",
+                          "BRX1": "UsrCity",
+                          "BRX2": "null"
+                        },
+                        "BRA3": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleEmptyValueExpression",
+                          "UId": "67dc7973-5fef-1bbb-0daa-bb37fd0169a4",
+                          "BRE1": "Lookup",
+                          "BVE1": "00000000-0000-0000-0000-000000000000"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "d2fcc527-a1e4-ae4f-141e-770b3053b8ef",
+                "BRT1": "Usrcountry"
+              }
+            ],
+            "BR3": "Autogenerated_ff85f3bb-a27b-8ef9-bdba-cf60fc61f925_ClearValue",
+            "BR5": "ff85f3bb-a27b-8ef9-bdba-cf60fc61f925",
+            "BR6": "6fb59975-26ca-9765-1b35-1a8ac1fa826b"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "6024856a-6cb5-31ac-a824-cbb2b4479e3f",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "8b0bb8e7-12cd-e6f9-b121-a88ab6ecd451",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                  "UId": "df9195b4-8f94-eae6-fcae-1ce25115af4b",
+                  "BCO1": {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                    "UId": "dc27f170-5123-8d1d-73bb-060809ed34b2",
+                    "BRE2": "AttributeValue",
+                    "BRX1": "UsrCity"
+                  },
+                  "BCO3": 1
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionSetValues",
+                    "UId": "902c7863-5599-13d6-25db-0d52fa5d7faf",
+                    "BSVS1": [
+                      {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleSetValueItem",
+                        "UId": "a3ad5a8a-6ab0-0216-1b9c-bc7a0afeb664",
+                        "BRA2": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                          "UId": "70f825be-383e-0331-42b6-9886529f1084",
+                          "BRE2": "AttributeValue",
+                          "BRX1": "Usrcountry",
+                          "BRX2": "null"
+                        },
+                        "BRA3": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                          "UId": "8870d325-18db-6c33-ac7d-54dd2ab2ccf2",
+                          "BRE1": "Lookup",
+                          "BRE2": "AttributeValue",
+                          "BRE3": "Country",
+                          "BRX1": "UsrCity.Country"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "f6cc589e-24f7-5a2d-5ad7-01591a176c98",
+                "BRT1": "UsrCity"
+              }
+            ],
+            "BR3": "Autogenerated_ff85f3bb-a27b-8ef9-bdba-cf60fc61f925_PopulateValue",
+            "BR5": "ff85f3bb-a27b-8ef9-bdba-cf60fc61f925",
+            "BR6": "6fb59975-26ca-9765-1b35-1a8ac1fa826b"
+          }
+        ]
+      }
+    }
+  }
+}

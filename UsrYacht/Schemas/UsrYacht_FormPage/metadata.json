@@ -22,6 +22,27 @@
   "A4": "b1f95746-da0a-488d-adcf-d03987d99ff0",
   "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a"
 }
++ MetaData.Schema.B2 {
+  "UId": "2653593f-765b-ba84-2a76-ecfd7a9bc519",
+  "A2": "PushmeButton_caption",
+  "A3": "b1f95746-da0a-488d-adcf-d03987d99ff0",
+  "A4": "b1f95746-da0a-488d-adcf-d03987d99ff0",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a"
+}
++ MetaData.Schema.B2 {
+  "UId": "07b84aa2-173e-b6da-9e01-4b8ff5a57977",
+  "A2": "addRecord_y4ak9nj_caption",
+  "A3": "b1f95746-da0a-488d-adcf-d03987d99ff0",
+  "A4": "b1f95746-da0a-488d-adcf-d03987d99ff0",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a"
+}
++ MetaData.Schema.B2 {
+  "UId": "50405585-b0c4-2500-11f8-e9190887c370",
+  "A2": "addRecord_zp661t6_caption",
+  "A3": "b1f95746-da0a-488d-adcf-d03987d99ff0",
+  "A4": "b1f95746-da0a-488d-adcf-d03987d99ff0",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a"
+}
 = MetaData.Schema.B2.["fd9e5bd2-19ad-68b5-1356-fe7b39d36f28"].A4 "b1f95746-da0a-488d-adcf-d03987d99ff0"
 = MetaData.Schema.B2.["a77180d7-a9d0-5c7d-a47b-74c0545a1774"].A4 "b1f95746-da0a-488d-adcf-d03987d99ff0"
 = MetaData.Schema.B2.["a53e6c9a-741a-21de-9293-9d87d6014595"].A4 "b1f95746-da0a-488d-adcf-d03987d99ff0"
@@ -39,6 +60,9 @@
   "71307dc2-5893-3557-86d9-ec97e7ad03be",
   "f6bec71a-2ebb-b206-eb6b-d59cc6e930aa",
   "cb570c26-0789-c66e-3c19-674cc08a6e4f",
+  "2653593f-765b-ba84-2a76-ecfd7a9bc519",
+  "07b84aa2-173e-b6da-9e01-4b8ff5a57977",
+  "50405585-b0c4-2500-11f8-e9190887c370",
   "fd9e5bd2-19ad-68b5-1356-fe7b39d36f28",
   "a77180d7-a9d0-5c7d-a47b-74c0545a1774",
   "a53e6c9a-741a-21de-9293-9d87d6014595",
@@ -56,7 +80,7 @@
 = MetaData.Schema.B6 "b6b7d8e5-2d57-4a5f-84fe-7a4db886c90e"
 = MetaData.Schema.HD1 "3b2e117f-8c6b-4ca5-80a2-7ebb497cddf9"
 + MetaData.Schema.HD15 1
-= MetaData.Schema.HD6 "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.ANGULAR_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},parameters:{{}},schemaVersion:0,optionalProperties:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});"
+= MetaData.Schema.HD6 "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.ANGULAR_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},parameters:{{}},schemaVersion:1,optionalProperties:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});"
 - MetaData.Schema.B7
 - MetaData.Schema.HD12
 + MetaData.Schema.B7 false

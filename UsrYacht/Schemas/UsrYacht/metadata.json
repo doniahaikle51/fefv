@@ -106,6 +106,40 @@
   "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
   "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
 }
++ MetaData.Schema.D2 {
+  "UId": "57face93-5acb-0654-dea6-ac938edc464b",
+  "A2": "UsrCity",
+  "A3": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A4": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "5ca90b6a-93e7-4448-befe-ab5166ec2cfe",
+  "E6": true,
+  "E20": true,
+  "E17": "UsrCityId",
+  "E18": "UsrCityName"
+}
++ MetaData.Schema.D2 {
+  "UId": "1f9bbead-297f-77a9-546d-259171a42da1",
+  "A2": "Usrcountry",
+  "A3": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A4": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "09fce1f8-515c-4296-95cd-8cd93f79a6cf",
+  "E6": true,
+  "E20": true,
+  "E17": "UsrcountryId",
+  "E18": "UsrcountryName"
+}
++ MetaData.Schema.D2 {
+  "UId": "29c9e616-8ad6-ceb9-6abc-a12e2a3c20e4",
+  "A2": "Usrticketprice",
+  "A3": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A4": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
+  "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
+}
 ~ MetaData.Schema.D2 [
   "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
   "e80190a5-03b2-4095-90f7-a193a960adee",
@@ -120,7 +154,10 @@
   "265cf3e5-014a-bb20-f4bb-f256d1f2b29e",
   "b12359d1-0732-46a3-c3ab-3c201945faa0",
   "0ac29b03-53af-737e-2539-dc6461724fbb",
-  "adb55d37-bbf5-eb8c-58c0-5b59ca3fa17d"
+  "adb55d37-bbf5-eb8c-58c0-5b59ca3fa17d",
+  "57face93-5acb-0654-dea6-ac938edc464b",
+  "1f9bbead-297f-77a9-546d-259171a42da1",
+  "29c9e616-8ad6-ceb9-6abc-a12e2a3c20e4"
 ]
 = MetaData.Schema.D20.A2 "UsrYachtEvents"
 + MetaData.Schema.D20.FA1 false

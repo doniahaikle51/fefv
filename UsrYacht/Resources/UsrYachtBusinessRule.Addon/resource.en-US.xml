@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="AddonConfig.Rules.6024856a-6cb5-31ac-a824-cbb2b4479e3f.Caption" Value="ChildRule-ff85f3bb-a27b-8ef9-bdba-cf60fc61f925-PopulateValue" />
+			<Item Name="AddonConfig.Rules.b94f1f5f-e73a-70d8-e529-10103adcbd61.Caption" Value="Apply static filter: " />
+			<Item Name="AddonConfig.Rules.c2bf8fe1-bbc7-5083-5459-30646d302bf3.Caption" Value="ChildRule-ff85f3bb-a27b-8ef9-bdba-cf60fc61f925-ClearValue" />
+			<Item Name="AddonConfig.Rules.ff85f3bb-a27b-8ef9-bdba-cf60fc61f925.Caption" Value="Apply filter: City" />
+			<Item Name="Caption" Value="yacht (Business rules)" />
+		</Items>
+	</Group>
+</Resources>
