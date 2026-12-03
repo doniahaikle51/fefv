@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e0392684-0bb7-491d-b0bd-9117b3b2986c",
+    "Name": "Usryachtrental",
+    "ModifiedOnUtc": "\/Date(1796319063000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "yacht rental",
+    "DependsOn": []
+  }
+}

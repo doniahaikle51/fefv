@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "dfa6a70b-ffb9-427e-81e4-0808b481bdfa",
+    "Name": "UsryachtrentalformPage",
+    "ModifiedOnUtc": "\/Date(1796318991000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "yacht rental form page"
+  }
+}

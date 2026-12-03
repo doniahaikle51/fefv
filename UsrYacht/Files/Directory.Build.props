@@ -7,6 +7,9 @@
 		<Compile Include="$(PkgPath)/UsrYacht/Schemas/Usrstatuss/Usrstatuss.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/Usrstatuss/Usrstatuss.cs')" />
 		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrTrafficLight/UsrTrafficLight.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrTrafficLight/UsrTrafficLight.cs')" />
 		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrYacht/UsrYacht.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrYacht/UsrYacht.cs')" />
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/Usryachtcategoriesstorage/Usryachtcategoriesstorage.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/Usryachtcategoriesstorage/Usryachtcategoriesstorage.cs')" />
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/Usryachtcategory/Usryachtcategory.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/Usryachtcategory/Usryachtcategory.cs')" />
 		<Compile Include="$(PkgPath)/UsrYacht/Schemas/UsrYachtdrive/UsrYachtdrive.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/UsrYachtdrive/UsrYachtdrive.cs')" />
+		<Compile Include="$(PkgPath)/UsrYacht/Schemas/Usryachtrental/Usryachtrental.cs" Condition="Exists('$(PkgPath)/UsrYacht/Schemas/Usryachtrental/Usryachtrental.cs')" />
 	</ItemGroup>
 </Project>

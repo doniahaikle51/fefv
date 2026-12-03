@@ -140,6 +140,43 @@
   "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
   "S2": "5cc8060d-6d10-4773-89fc-8c12d6f659a6"
 }
++ MetaData.Schema.D2 {
+  "UId": "08f4730f-4cb6-4bbc-bcae-d7c52431235d",
+  "A2": "Usryachtrental",
+  "A3": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A4": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "e0392684-0bb7-491d-b0bd-9117b3b2986c",
+  "E6": true,
+  "E20": true,
+  "E17": "UsryachtrentalId"
+}
++ MetaData.Schema.D2 {
+  "UId": "14a85637-0f51-da94-88eb-df6e29a3b413",
+  "A2": "Usrcategorystorage",
+  "A3": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A4": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "f8fee796-4958-4ff0-8b53-d14854cf8ec0",
+  "E6": true,
+  "E20": true,
+  "E17": "UsrcategorystorageId"
+}
++ MetaData.Schema.D2 {
+  "UId": "fe857bce-7eea-f9d4-94d5-3ad52b194730",
+  "A2": "UsrCategory",
+  "A3": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A4": "52f987fa-4dc8-45ed-9adb-13eb7793d7bc",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "6f455f34-3dac-40ac-abad-b6134bec8670",
+  "E6": true,
+  "E20": true,
+  "E17": "UsrCategoryId",
+  "E18": "UsrCategoryName"
+}
 ~ MetaData.Schema.D2 [
   "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
   "e80190a5-03b2-4095-90f7-a193a960adee",
@@ -157,7 +194,10 @@
   "adb55d37-bbf5-eb8c-58c0-5b59ca3fa17d",
   "57face93-5acb-0654-dea6-ac938edc464b",
   "1f9bbead-297f-77a9-546d-259171a42da1",
-  "29c9e616-8ad6-ceb9-6abc-a12e2a3c20e4"
+  "29c9e616-8ad6-ceb9-6abc-a12e2a3c20e4",
+  "08f4730f-4cb6-4bbc-bcae-d7c52431235d",
+  "14a85637-0f51-da94-88eb-df6e29a3b413",
+  "fe857bce-7eea-f9d4-94d5-3ad52b194730"
 ]
 = MetaData.Schema.D20.A2 "UsrYachtEvents"
 + MetaData.Schema.D20.FA1 false

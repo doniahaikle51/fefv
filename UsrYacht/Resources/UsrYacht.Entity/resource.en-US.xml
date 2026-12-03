@@ -3,6 +3,7 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="yacht" />
+			<Item Name="Columns.UsrCategory.Caption" Value="category" />
 			<Item Name="Columns.UsrCity.Caption" Value="City" />
 			<Item Name="Columns.UsrComment.Caption" Value="Comment" />
 			<Item Name="Columns.UsrManager.Caption" Value="Manager" />
@@ -11,9 +12,11 @@
 			<Item Name="Columns.UsrPrice.Caption" Value="Price per day, EUR  " />
 			<Item Name="Columns.UsrStatus.Caption" Value="Status" />
 			<Item Name="Columns.UsrYachtdrive.Caption" Value="Yacht drive" />
+			<Item Name="Columns.Usrcategorystorage.Caption" Value="categorystorage" />
 			<Item Name="Columns.Usrcountry.Caption" Value="country" />
 			<Item Name="Columns.Usrnumber.Caption" Value="number " />
 			<Item Name="Columns.Usrticketprice.Caption" Value="ticket price" />
+			<Item Name="Columns.Usryachtrental.Caption" Value="yacht rental" />
 		</Items>
 	</Group>
 </Resources>

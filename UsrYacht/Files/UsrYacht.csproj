@@ -704,7 +704,10 @@
 		<Compile Remove="$(RelativePkgFolderPath)/UsrYacht/Schemas/Usrstatuss/Usrstatuss.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrYacht/Schemas/Usrstatuss/Usrstatuss.cs')" />
 		<Compile Remove="$(RelativePkgFolderPath)/UsrYacht/Schemas/UsrTrafficLight/UsrTrafficLight.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrYacht/Schemas/UsrTrafficLight/UsrTrafficLight.cs')" />
 		<Compile Remove="$(RelativePkgFolderPath)/UsrYacht/Schemas/UsrYacht/UsrYacht.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrYacht/Schemas/UsrYacht/UsrYacht.cs')" />
+		<Compile Remove="$(RelativePkgFolderPath)/UsrYacht/Schemas/Usryachtcategoriesstorage/Usryachtcategoriesstorage.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrYacht/Schemas/Usryachtcategoriesstorage/Usryachtcategoriesstorage.cs')" />
+		<Compile Remove="$(RelativePkgFolderPath)/UsrYacht/Schemas/Usryachtcategory/Usryachtcategory.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrYacht/Schemas/Usryachtcategory/Usryachtcategory.cs')" />
 		<Compile Remove="$(RelativePkgFolderPath)/UsrYacht/Schemas/UsrYachtdrive/UsrYachtdrive.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrYacht/Schemas/UsrYachtdrive/UsrYachtdrive.cs')" />
+		<Compile Remove="$(RelativePkgFolderPath)/UsrYacht/Schemas/Usryachtrental/Usryachtrental.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrYacht/Schemas/Usryachtrental/Usryachtrental.cs')" />
 	</ItemGroup>
 	<ItemGroup Label="3rd Party References"></ItemGroup>
 	<Target Name="Paths" BeforeTargets="BeforeCompile">

@@ -1,0 +1,35 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "a6a3722d-e916-4f29-a50e-3539873f7c9b",
+      "A2": "UsryachtrentalRelatedPage",
+      "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "b6b7d8e5-2d57-4a5f-84fe-7a4db886c90e",
+      "B8": "10.0.0.858",
+      "AD1": "e0392684-0bb7-491d-b0bd-9117b3b2986c",
+      "AD2": "EntitySchemaManager",
+      "AD3": "RelatedPage",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+  "Pages": [
+    {
+      "UId": "1dfce36d-a766-1559-391d-19d84ae64ed4",
+      "PageSchemaUId": "dfa6a70b-ffb9-427e-81e4-0808b481bdfa",
+      "IsDefault": true,
+      "IsSspDefault": false,
+      "Actions": {
+        "Add": false
+      },
+      "Role": "a29a3ba5-4b0d-de11-9a51-005056c00008",
+      "TypeColumnValue": null
+    }
+  ],
+  "TypeColumnUId": null
+}
+    }
+  }
+}

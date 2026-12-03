@@ -1,0 +1,53 @@
+= MetaData.Schema.UId "dfa6a70b-ffb9-427e-81e4-0808b481bdfa"
+= MetaData.Schema.A2 "UsryachtrentalformPage"
+= MetaData.Schema.A5 "5d09200a-1a6a-43db-99d8-ddbce0c45b1a"
++ MetaData.Schema.B2 {
+  "UId": "722b4b61-e001-cff7-905e-fb1a4046dac6",
+  "A2": "PageTitle_caption",
+  "A3": "dfa6a70b-ffb9-427e-81e4-0808b481bdfa",
+  "A4": "dfa6a70b-ffb9-427e-81e4-0808b481bdfa",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a"
+}
++ MetaData.Schema.B2 {
+  "UId": "7d68ea2b-2ea6-356b-7be3-8df170d99f15",
+  "A2": "addRecord_m6oj9f1_caption",
+  "A3": "dfa6a70b-ffb9-427e-81e4-0808b481bdfa",
+  "A4": "dfa6a70b-ffb9-427e-81e4-0808b481bdfa",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a"
+}
++ MetaData.Schema.B2 {
+  "UId": "7528a165-c48c-703e-681f-578937ca35ac",
+  "A2": "addRecord_ftwee68_caption",
+  "A3": "dfa6a70b-ffb9-427e-81e4-0808b481bdfa",
+  "A4": "dfa6a70b-ffb9-427e-81e4-0808b481bdfa",
+  "A5": "5d09200a-1a6a-43db-99d8-ddbce0c45b1a"
+}
+= MetaData.Schema.B2.["3e977072-67fa-588e-d554-1d5c45e71ae9"].A4 "dfa6a70b-ffb9-427e-81e4-0808b481bdfa"
+= MetaData.Schema.B2.["231defdf-a768-e23a-fb30-1af82d65f9f9"].A4 "dfa6a70b-ffb9-427e-81e4-0808b481bdfa"
+= MetaData.Schema.B2.["ec6cab03-1f08-4d53-9ca9-7a76f4b90b87"].A4 "dfa6a70b-ffb9-427e-81e4-0808b481bdfa"
+= MetaData.Schema.B2.["7ef16282-5424-f01b-7256-9b04a007dc3b"].A4 "dfa6a70b-ffb9-427e-81e4-0808b481bdfa"
+= MetaData.Schema.B2.["0011a5bb-3302-742c-a621-c833f2ec8174"].A4 "dfa6a70b-ffb9-427e-81e4-0808b481bdfa"
+= MetaData.Schema.B2.["67995f5e-d70a-e2a3-5494-a22737ff9c44"].A4 "dfa6a70b-ffb9-427e-81e4-0808b481bdfa"
+= MetaData.Schema.B2.["be578da5-5d7d-ab2f-1e20-3e60b2942dd8"].A4 "dfa6a70b-ffb9-427e-81e4-0808b481bdfa"
+~ MetaData.Schema.B2 [
+  "722b4b61-e001-cff7-905e-fb1a4046dac6",
+  "7d68ea2b-2ea6-356b-7be3-8df170d99f15",
+  "7528a165-c48c-703e-681f-578937ca35ac",
+  "3e977072-67fa-588e-d554-1d5c45e71ae9",
+  "231defdf-a768-e23a-fb30-1af82d65f9f9",
+  "ec6cab03-1f08-4d53-9ca9-7a76f4b90b87",
+  "7ef16282-5424-f01b-7256-9b04a007dc3b",
+  "0011a5bb-3302-742c-a621-c833f2ec8174",
+  "67995f5e-d70a-e2a3-5494-a22737ff9c44",
+  "be578da5-5d7d-ab2f-1e20-3e60b2942dd8"
+]
+= MetaData.Schema.B6 "b6b7d8e5-2d57-4a5f-84fe-7a4db886c90e"
+= MetaData.Schema.B8 "10.0.0.858"
+= MetaData.Schema.HD1 "ecdcc8ff-272c-4957-9381-7d74ce17e140"
++ MetaData.Schema.HD15 1
+= MetaData.Schema.HD6 "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.ANGULAR_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},parameters:{{}},schemaVersion:0,optionalProperties:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});"
+- MetaData.Schema.HD2
+- MetaData.Schema.HD9
+- MetaData.Schema.HD10
+- MetaData.Schema.B7
++ MetaData.Schema.B7 false

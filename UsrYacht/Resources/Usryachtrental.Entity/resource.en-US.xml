@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="yacht rental" />
+			<Item Name="Columns.UsrComment.Caption" Value="comment" />
+			<Item Name="Columns.UsrCustomer.Caption" Value="Customer" />
+			<Item Name="Columns.Usrenddate.Caption" Value="end date" />
+			<Item Name="Columns.Usrparentyacht.Caption" Value="parent yacht" />
+			<Item Name="Columns.Usrstartdate.Caption" Value="start date" />
+		</Items>
+	</Group>
+</Resources>
