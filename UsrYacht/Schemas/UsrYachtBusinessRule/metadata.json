@@ -241,8 +241,7 @@
                           "UId": "85eecf56-a82d-f637-b500-c57a51e0fd0d",
                           "BRE1": "Float2",
                           "BRE2": "AttributeValue",
-                          "BRX1": "Usrticketprice",
-                          "BRX2": "null"
+                          "BRX1": "Usrticketprice"
                         },
                         "BRA3": {
                           "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleFormulaExpression",
@@ -251,22 +250,22 @@
                           "BRF1": [
                             {
                               "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.ParameterMapping",
-                              "UId": "c27de08d-e230-01ac-f260-9febe2adccce",
+                              "UId": "41c85acf-8a65-2a19-8988-24038be57afd",
                               "BRP1": "UsrYachtIdParameter",
                               "BRP2": {
                                 "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
-                                "UId": "3e09a80b-a343-0727-3a44-ab2b2095ab09",
+                                "UId": "9131f4b8-74c7-59c1-2e03-4f0892522ede",
                                 "BRE2": "AttributeValue",
                                 "BRX1": "Id"
                               }
                             },
                             {
                               "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.ParameterMapping",
-                              "UId": "288164d3-bd44-8f3a-279b-323a8bead5e5",
+                              "UId": "55438d57-eb34-bfbb-e4f8-ab1d0663cc97",
                               "BRP1": "UsrYachtfieldValuesParameter",
                               "BRP2": {
                                 "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleContextExpression",
-                                "UId": "626178e3-dffd-1ee1-d219-7891231f048b"
+                                "UId": "8d02f5be-2808-b8d5-ee79-c1d49253e06d"
                               }
                             }
                           ],

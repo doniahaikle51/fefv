@@ -3,7 +3,6 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="AddonConfig.Rules.7f7d8033-a744-0e93-a75e-9c767ade7dbf.Caption" Value="Hide elements: Comment" />
-			<Item Name="AddonConfig.Rules.aa5dd918-9d24-a2d1-3dcd-2b10a6aa4c88.Caption" Value="Show elements: ticket price" />
 			<Item Name="Caption" Value="yacht form page (Business rules)" />
 		</Items>
 	</Group>

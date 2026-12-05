@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="avegare ticket price Output page" />
+			<Item Name="Parameters.37ca3928-cc90-01c7-ba9c-6633591542cc.Caption" Value="sql text" />
+			<Item Name="Parameters.ee04dece-09ee-360a-6400-c35400534c7f.Caption" Value="avegare ticket price" />
+		</Items>
+	</Group>
+</Resources>

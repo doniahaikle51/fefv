@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "b0a95e4e-5e43-46a7-a104-070f53ada409",
+    "Name": "UsrProcess_bc5aa47",
+    "ModifiedOnUtc": "\/Date(1796398126000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Calculate avegaree ticket price",
+    "DependsOn": []
+  }
+}

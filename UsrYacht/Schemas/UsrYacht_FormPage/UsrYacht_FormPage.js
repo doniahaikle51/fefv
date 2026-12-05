@@ -2,18 +2,40 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 	return {
 		viewConfigDiff: /**SCHEMA_VIEW_CONFIG_DIFF*/[
 			{
-				"operation": "move",
-				"name": "CardContentContainer",
-				"parentName": "MainContainer",
-				"propertyName": "items",
-				"index": 0
+				"operation": "merge",
+				"name": "CardToggleContainer",
+				"values": {
+					"justifyContent": "space-between",
+					"visible": true,
+					"padding": {
+						"top": "none",
+						"right": "none",
+						"bottom": "none",
+						"left": "none"
+					},
+					"color": "transparent",
+					"borderRadius": "none",
+					"alignItems": "center",
+					"direction": "row",
+					"gap": "small",
+					"wrap": "wrap"
+				}
 			},
 			{
-				"operation": "move",
-				"name": "Tabs",
-				"parentName": "CenterContainer",
-				"propertyName": "items",
-				"index": 0
+				"operation": "merge",
+				"name": "CardContentWrapper",
+				"values": {
+					"padding": {
+						"left": "small",
+						"right": "small",
+						"top": "none",
+						"bottom": "none"
+					},
+					"visible": true,
+					"color": "transparent",
+					"borderRadius": "none",
+					"alignItems": "stretch"
+				}
 			},
 			{
 				"operation": "merge",
@@ -51,6 +73,19 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 			},
 			{
 				"operation": "merge",
+				"name": "CardToggleTabPanel",
+				"values": {
+					"styleType": "default",
+					"bodyBackgroundColor": "primary-contrast-500",
+					"selectedTabTitleColor": "auto",
+					"tabTitleColor": "auto",
+					"underlineSelectedTabColor": "auto",
+					"headerBackgroundColor": "auto",
+					"allowToggleClose": true
+				}
+			},
+			{
+				"operation": "merge",
 				"name": "Feed",
 				"values": {
 					"dataSourceName": "PDS",
@@ -74,6 +109,58 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 			},
 			{
 				"operation": "insert",
+				"name": "Button",
+				"values": {
+					"type": "crt.Button",
+					"caption": "Calculate average ticket price",
+					"color": "outline",
+					"disabled": false,
+					"size": "large",
+					"iconPosition": "left-icon",
+					"visible": true,
+					"icon": "actions-button-icon",
+					"menuItems": [],
+					"clickMode": "default",
+					"clicked": {
+						"request": "crt.RunBusinessProcessRequest",
+						"params": {
+							"processName": "UsrProcess_bc5aa47",
+							"processRunType": "ForTheSelectedPage",
+							"saveAtProcessStart": true,
+							"showNotification": true,
+							"recordIdProcessParameterName": "YachtIdParameter"
+						}
+					}
+				},
+				"parentName": "CardToggleContainer",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "RunAverageTicketPriceProcessMenuItem",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "Calculate for this yacht",
+					"visible": true,
+					"clicked": {
+						"request": "crt.RunBusinessProcessRequest",
+						"params": {
+							"processName": "UsrProcess_bc5aa47",
+							"processRunType": "ForTheSelectedPage",
+							"saveAtProcessStart": true,
+							"showNotification": true,
+							"recordIdProcessParameterName": "YachtIdParameter"
+						}
+					},
+					"icon": "save-button-icon"
+				},
+				"parentName": "Button",
+				"propertyName": "menuItems",
+				"index": 0
+			},
+			{
+				"operation": "insert",
 				"name": "PushmeButton",
 				"values": {
 					"type": "crt.Button",
@@ -91,22 +178,22 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				},
 				"parentName": "CardToggleContainer",
 				"propertyName": "items",
-				"index": 1
+				"index": 2
 			},
 			{
 				"operation": "insert",
 				"name": "UsrName",
 				"values": {
-					"layoutConfig": {
-						"column": 1,
-						"row": 1,
-						"colSpan": 1,
-						"rowSpan": 1
-					},
 					"type": "crt.Input",
 					"label": "$Resources.Strings.UsrName",
 					"control": "$UsrName",
-					"labelPosition": "auto"
+					"labelPosition": "auto",
+					"layoutConfig": {
+						"column": 1,
+						"colSpan": 1,
+						"row": 1,
+						"rowSpan": 1
+					}
 				},
 				"parentName": "SideAreaProfileContainer",
 				"propertyName": "items",
@@ -136,7 +223,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 			},
 			{
 				"operation": "insert",
-				"name": "ticketprice",
+				"name": "NumberInput_e3s2anz",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
@@ -145,13 +232,12 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 						"rowSpan": 1
 					},
 					"type": "crt.NumberInput",
-					"label": "$Resources.Strings.PDS_Usrticketprice_889hu0m",
-					"control": "$PDS_Usrticketprice_889hu0m",
-					"readonly": true,
+					"label": "$Resources.Strings.PDS_Usrticketprice_zzmhgpc",
+					"control": "$PDS_Usrticketprice_zzmhgpc",
+					"readonly": false,
 					"placeholder": "",
 					"labelPosition": "auto",
-					"tooltip": "",
-					"visible": true
+					"tooltip": ""
 				},
 				"parentName": "SideAreaProfileContainer",
 				"propertyName": "items",
@@ -171,7 +257,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"label": "$Resources.Strings.PDS_UsrYachtdrive_jn7uztf",
 					"ariaLabel": "",
 					"isAddAllowed": true,
-					"showValueAsLink": true,
+					"showValueAsLink": false,
 					"labelPosition": "auto",
 					"controlActions": [],
 					"listActions": [],
@@ -193,7 +279,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"code": "addRecord",
 					"type": "crt.ComboboxSearchTextAction",
 					"icon": "combobox-add-new",
-					"caption": "#ResourceString(addRecord_p946g5j_caption)#",
+					"caption": "Add new",
 					"clicked": {
 						"request": "crt.CreateRecordFromLookupRequest",
 						"params": {}
@@ -207,6 +293,12 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				"operation": "insert",
 				"name": "ComboBox_m1j64n3",
 				"values": {
+					"layoutConfig": {
+						"column": 2,
+						"colSpan": 1,
+						"row": 1,
+						"rowSpan": 1
+					},
 					"type": "crt.ComboBox",
 					"label": "$Resources.Strings.PDS_UsrStatus_b4h6oyx",
 					"ariaLabel": "",
@@ -216,17 +308,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"controlActions": [],
 					"listActions": [],
 					"tooltip": "",
-					"control": "$PDS_UsrStatus_b4h6oyx",
-					"layoutConfig": {
-						"column": 2,
-						"colSpan": 1,
-						"row": 1,
-						"rowSpan": 1
-					},
-					"visible": true,
-					"readonly": false,
-					"placeholder": "",
-					"valueDetails": null
+					"control": "$PDS_UsrStatus_b4h6oyx"
 				},
 				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
@@ -291,11 +373,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"controlActions": [],
 					"listActions": [],
 					"tooltip": "",
-					"control": "$PDS_UsrManager_w0yndd4",
-					"visible": true,
-					"readonly": false,
-					"placeholder": "",
-					"valueDetails": null
+					"control": "$PDS_UsrManager_w0yndd4"
 				},
 				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
@@ -342,12 +420,36 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 			},
 			{
 				"operation": "insert",
-				"name": "Input_s0fxuvd",
+				"name": "Manageremail",
 				"values": {
 					"layoutConfig": {
 						"column": 2,
 						"colSpan": 1,
 						"row": 3,
+						"rowSpan": 1
+					},
+					"type": "crt.Input",
+					"label": "Manager email",
+					"control": "$PDS_UsrManagerEmail_pqfbs75",
+					"placeholder": "",
+					"tooltip": "",
+					"readonly": true,
+					"multiline": false,
+					"labelPosition": "auto",
+					"visible": true
+				},
+				"parentName": "GeneralInfoTabContainer",
+				"propertyName": "items",
+				"index": 5
+			},
+			{
+				"operation": "insert",
+				"name": "Input_s0fxuvd",
+				"values": {
+					"layoutConfig": {
+						"column": 2,
+						"colSpan": 1,
+						"row": 4,
 						"rowSpan": 1
 					},
 					"type": "crt.Input",
@@ -361,7 +463,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				},
 				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
-				"index": 5
+				"index": 6
 			},
 			{
 				"operation": "insert",
@@ -382,15 +484,11 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"controlActions": [],
 					"listActions": [],
 					"tooltip": "",
-					"control": "$PDS_Usrcountry_5fbcsa7",
-					"visible": true,
-					"readonly": false,
-					"placeholder": "",
-					"valueDetails": null
+					"control": "$PDS_Usrcountry_5fbcsa7"
 				},
 				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
-				"index": 6
+				"index": 7
 			},
 			{
 				"operation": "insert",
@@ -416,7 +514,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"layoutConfig": {
 						"column": 2,
 						"colSpan": 1,
-						"row": 4,
+						"row": 5,
 						"rowSpan": 1
 					},
 					"type": "crt.ComboBox",
@@ -428,15 +526,11 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"controlActions": [],
 					"listActions": [],
 					"tooltip": "",
-					"control": "$PDS_UsrCity_we06hsw",
-					"visible": true,
-					"readonly": false,
-					"placeholder": "",
-					"valueDetails": null
+					"control": "$PDS_UsrCity_we06hsw"
 				},
 				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
-				"index": 7
+				"index": 8
 			},
 			{
 				"operation": "insert",
@@ -459,12 +553,6 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				"operation": "insert",
 				"name": "CategoriesMultiSelect",
 				"values": {
-					"layoutConfig": {
-						"column": 1,
-						"colSpan": 1,
-						"row": 5,
-						"rowSpan": 1
-					},
 					"type": "crt.MultiSelect",
 					"label": "#ResourceString(CategoriesMultiSelect_label)#",
 					"recordId": "$Id",
@@ -477,9 +565,9 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"tooltip": "",
 					"required": false
 				},
-				"parentName": "GeneralInfoTabContainer",
+				"parentName": "GeneralInfoTab",
 				"propertyName": "items",
-				"index": 8
+				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -505,7 +593,7 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				},
 				"parentName": "GeneralInfoTab",
 				"propertyName": "items",
-				"index": 1
+				"index": 2
 			},
 			{
 				"operation": "insert",
@@ -736,16 +824,10 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"primaryColumnName": "GridDetail_tyuael6DS_Id",
 					"columns": [
 						{
-							"id": "71c657f9-92ca-56e3-29fd-3dcd423c8d4d",
-							"code": "GridDetail_tyuael6DS_UsrComment",
-							"caption": "#ResourceString(GridDetail_tyuael6DS_UsrComment)#",
-							"dataValueType": 27
-						},
-						{
-							"id": "44d8f857-2097-4045-6e1a-c9030700af32",
-							"code": "GridDetail_tyuael6DS_UsrComment",
-							"caption": "#ResourceString(GridDetail_tyuael6DS_UsrComment)#",
-							"dataValueType": 27
+							"id": "b2ce1a6c-2a8d-3290-7783-62241dd777d6",
+							"code": "GridDetail_tyuael6DS_Usrstartdate",
+							"caption": "#ResourceString(GridDetail_tyuael6DS_Usrstartdate)#",
+							"dataValueType": 8
 						},
 						{
 							"id": "67c07ef2-1ee4-5ced-6976-c366c7a00cea",
@@ -754,16 +836,17 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 							"dataValueType": 8
 						},
 						{
-							"id": "b2ce1a6c-2a8d-3290-7783-62241dd777d6",
-							"code": "GridDetail_tyuael6DS_Usrstartdate",
-							"caption": "#ResourceString(GridDetail_tyuael6DS_Usrstartdate)#",
-							"dataValueType": 8
-						},
-						{
 							"id": "ca7805b4-5fa9-ad50-80ef-59f7a5959979",
 							"code": "GridDetail_tyuael6DS_CreatedOn",
 							"caption": "#ResourceString(GridDetail_tyuael6DS_CreatedOn)#",
-							"dataValueType": 7
+							"dataValueType": 7,
+							"width": 140
+						},
+						{
+							"id": "71c657f9-92ca-56e3-29fd-3dcd423c8d4d",
+							"code": "GridDetail_tyuael6DS_UsrComment",
+							"caption": "#ResourceString(GridDetail_tyuael6DS_UsrComment)#",
+							"dataValueType": 27
 						}
 					],
 					"placeholder": false
@@ -785,18 +868,33 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 							"path": "PDS.UsrName"
 						}
 					},
+					"PDS_UsrManagerEmail_pqfbs75": {
+						"modelConfig": {
+							"path": "PDS.UsrManagerEmail_pqfbs75"
+						}
+					},
 					"PDS_UsrPrice_e4jkhb8": {
 						"modelConfig": {
 							"path": "PDS.UsrPrice"
+						},
+						"validators": {
+							"MySuperValidator": {
+								"type": "usr.DGValidator",
+								"params": {
+									"minValue": 200,
+									"message": "Price must be at least 200."
+								}
+							}
 						}
 					},
-					"validators": {
-						"MySuperValidator": {
-							"type": "usr.DGValidator",
-							"params": {
-								"minValue": 2,
-								"message": "#ResourceString(PassengerCountCannotBeLess)#"
-							}
+					"PDS_UsrYachtdrive_jn7uztf": {
+						"modelConfig": {
+							"path": "PDS.UsrYachtdrive"
+						}
+					},
+					"PDS_Usrticketprice_889hu0m": {
+						"modelConfig": {
+							"path": "PDS.Usrticketprice"
 						}
 					},
 					"PDS_UsrStatus_b4h6oyx": {
@@ -840,31 +938,22 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 							}
 						}
 					},
-					"PDS_UsrPassengerCount_oy7tnws": {
-						"modelConfig": {
-							"path": "PDS.UsrPassengerCount"
-						}
-					},
 					"PDS_Usrnumber_2gxdwou": {
 						"modelConfig": {
 							"path": "PDS.Usrnumber"
 						}
 					},
-					"PDS_UsrYachtdrive_jn7uztf": {
+					"PDS_UsrPassengerCount_oy7tnws": {
 						"modelConfig": {
-							"path": "PDS.UsrYachtdrive"
-						}
-					},
-					"PDS_UsrYachtdrive_jn7uztf_List": {
-						"isCollection": true,
-						"modelConfig": {
-							"sortingConfig": {
-								"default": [
-									{
-										"columnName": "Name",
-										"direction": "asc"
-									}
-								]
+							"path": "PDS.UsrPassengerCount"
+						},
+						"validators": {
+							"PassengerValidator": {
+								"type": "usr.DGValidator",
+								"params": {
+									"minValue": 2,
+									"message": "Passenger count must be at least 2."
+								}
 							}
 						}
 					},
@@ -904,11 +993,6 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 							}
 						}
 					},
-					"PDS_Usrticketprice_889hu0m": {
-						"modelConfig": {
-							"path": "PDS.Usrticketprice"
-						}
-					},
 					"GridDetail_tyuael6": {
 						"isCollection": true,
 						"modelConfig": {
@@ -922,9 +1006,9 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 						},
 						"viewModelConfig": {
 							"attributes": {
-								"GridDetail_tyuael6DS_UsrComment": {
+								"GridDetail_tyuael6DS_Usrstartdate": {
 									"modelConfig": {
-										"path": "GridDetail_tyuael6DS.UsrComment"
+										"path": "GridDetail_tyuael6DS.Usrstartdate"
 									}
 								},
 								"GridDetail_tyuael6DS_Usrenddate": {
@@ -932,14 +1016,14 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 										"path": "GridDetail_tyuael6DS.Usrenddate"
 									}
 								},
-								"GridDetail_tyuael6DS_Usrstartdate": {
-									"modelConfig": {
-										"path": "GridDetail_tyuael6DS.Usrstartdate"
-									}
-								},
 								"GridDetail_tyuael6DS_CreatedOn": {
 									"modelConfig": {
 										"path": "GridDetail_tyuael6DS.CreatedOn"
+									}
+								},
+								"GridDetail_tyuael6DS_UsrComment": {
+									"modelConfig": {
+										"path": "GridDetail_tyuael6DS.UsrComment"
 									}
 								},
 								"GridDetail_tyuael6DS_Id": {
@@ -952,6 +1036,11 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					},
 					"CategoriesMultiSelect_List_Items_Predefined_Filter": {
 						"value": null
+					},
+					"PDS_Usrticketprice_zzmhgpc": {
+						"modelConfig": {
+							"path": "PDS.Usrticketprice"
+						}
 					}
 				}
 			},
@@ -972,7 +1061,15 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				"operation": "merge",
 				"path": [],
 				"values": {
-					"primaryDataSourceName": "PDS"
+					"primaryDataSourceName": "PDS",
+					"dependencies": {
+						"GridDetail_tyuael6DS": [
+							{
+								"attributePath": "Usrparentyacht",
+								"relationPath": "PDS.Id"
+							}
+						]
+					}
 				}
 			},
 			{
@@ -984,7 +1081,13 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 					"PDS": {
 						"type": "crt.EntityDataSource",
 						"config": {
-							"entitySchemaName": "UsrYacht"
+							"entitySchemaName": "UsrYacht",
+							"attributes": {
+								"UsrManagerEmail_pqfbs75": {
+									"path": "UsrManager.Email",
+									"type": "ForwardReference"
+								}
+							}
 						},
 						"scope": "page"
 					},
@@ -994,17 +1097,17 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 						"config": {
 							"entitySchemaName": "Usryachtrental",
 							"attributes": {
-								"UsrComment": {
-									"path": "UsrComment"
+								"Usrstartdate": {
+									"path": "Usrstartdate"
 								},
 								"Usrenddate": {
 									"path": "Usrenddate"
 								},
-								"Usrstartdate": {
-									"path": "Usrstartdate"
-								},
 								"CreatedOn": {
 									"path": "CreatedOn"
+								},
+								"UsrComment": {
+									"path": "UsrComment"
 								}
 							}
 						}
@@ -1015,66 +1118,54 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 		handlers: /**SCHEMA_HANDLERS*/[
 			{
 				request: "usr.PushButtonRequest",
-				/* Implementation of the custom query handler. */
 				handler: async (request, next) => {
 					console.log("Button works...");
 					Terrasoft.showInformation("My button was pressed.");
-					var price = await request.$context.PDS_UsrPrice_e4jkhb8;
+					const price = await request.$context.PDS_UsrPrice_e4jkhb8;
 					console.log("Price = " + price);
 					request.$context.PDS_UsrComment_hkljzus = "comment from JS code!";
-					/* Call the next handler if it exists and return its result. */
 					return next?.handle(request);
 				}
 			},
 			{
-   request: "crt.HandleViewModelAttributeChangeRequest",
-   handler: async (request, next) => {
-       if (
-           request.attributeName === "PDS_UsrPrice_e4jkhb8" ||
-           request.attributeName === "PDS_UsrPassengerCount_oy7tnws"
-       ) {
-           let price = await request.$context.PDS_UsrPrice_e4jkhb8;
-           let passengers = await request.$context.PDS_UsrPassengerCount_oy7tnws;
-           let ticket_price = 0;
-           if (passengers) {
-               ticket_price = price / passengers;
-           }
-           request.$context.PDS_Usrticketprice_889hu0m = ticket_price;
-       }
-       return next?.handle(request);
-   }
-},
-			
-  {
-   request: "crt.HandleViewModelAttributeChangeRequest",
-   handler: async (request, next) => {
-       if (request.attributeName === "PDS_Usrticketprice_889hu0m") {
-           console.log(
-               "Ticket price: " +
-               await request.$context.PDS_Usrticketprice_889hu0m
-           );
-       }
-       return next?.handle(request);
-   }
-}
+				request: "crt.HandleViewModelAttributeChangeRequest",
+				handler: async (request, next) => {
+					const changedAttr = request.attributeName;
 
-			
-]/**SCHEMA_HANDLERS*/,
+					if (changedAttr === "PDS_UsrPrice_e4jkhb8" ||
+						changedAttr === "PDS_UsrPassengerCount_oy7tnws") {
+						const price = await request.$context.PDS_UsrPrice_e4jkhb8;
+						const passengers = await request.$context.PDS_UsrPassengerCount_oy7tnws;
+						let ticketPrice = 0;
+						if (Number.isFinite(price) && passengers > 0) {
+							ticketPrice = price / passengers;
+						}
+						request.$context.PDS_Usrticketprice_889hu0m = ticketPrice;
+					}
+
+					if (changedAttr === "PDS_Usrticketprice_889hu0m") {
+						const ticketPrice = await request.$context.PDS_Usrticketprice_889hu0m;
+						console.log("Ticket price: " + ticketPrice);
+					}
+
+					return next?.handle(request);
+				}
+			}
+		]/**SCHEMA_HANDLERS*/,
 		converters: /**SCHEMA_CONVERTERS*/{}/**SCHEMA_CONVERTERS*/,
-		validators: /**SCHEMA_VALIDATORS*/{/* The validator type must contain a vendor prefix.
-			Format the validator type in PascalCase. */
+		validators: /**SCHEMA_VALIDATORS*/{
 			"usr.DGValidator": {
 				validator: function (config) {
 					return function (control) {
-						let value = control.value;
-						let minValue = config.minValue;
-						let valueIsCorrect = value >= minValue;
-						var result;
+						const value = control.value;
+						const minValue = config.minValue;
+						const valueIsCorrect = value >= minValue;
+						let result;
 						if (valueIsCorrect) {
 							result = null;
 						} else {
 							result = {
-								"usr.DGValidator": { 
+								"usr.DGValidator": {
 									message: config.message
 								}
 							};
